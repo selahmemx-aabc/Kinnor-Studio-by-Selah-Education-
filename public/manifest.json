@@ -9,13 +9,13 @@
   "theme_color": "#050606",
   "icons": [
     {
-      "src": "/kinnor-logo-512.png",
+      "src": "/assets/aistudio/kinnor-logo-512_055e5bce.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "/kinnor-logo-512.png",
+      "src": "/assets/aistudio/kinnor-logo-512_055e5bce.png",
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any maskable"
