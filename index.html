@@ -3,13 +3,18 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Kinnor Studio — by Selah</title>
-    <meta name="description" content="Kinnor Studio by Selah: laboratorio educativo de teoría musical, armonía en tiempo real, escalas modales, MIDI y lectura en pentagrama." />
-    <meta property="og:title" content="Kinnor Studio — by Selah" />
+    <title>Kinnor Studio – by Selah Education</title>
+    <meta name="description" content="Kinnor Studio by Selah Education: laboratorio educativo de teoría musical, armonía en tiempo real, escalas modales, MIDI y lectura en pentagrama." />
+    <meta property="og:title" content="Kinnor Studio – by Selah Education" />
     <meta property="og:description" content="Laboratorio educativo de teoría musical, armonía en tiempo real, escalas modales, MIDI y lectura en pentagrama." />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#050606" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
     <link rel="icon" type="image/png" href="/assets/aistudio/kinnor-logo-512_055e5bce.png" />
+    <link rel="apple-touch-icon" href="/assets/aistudio/kinnor-logo-512_055e5bce.png" />
+    <link rel="manifest" href="/manifest.json" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -17,6 +22,14 @@
   <body class="bg-[#050606] text-slate-100 antialiased selection:bg-[#22C55E]/30 selection:text-white">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', () => {
+          navigator.serviceWorker.register('/sw.js').catch((err) => {
+            console.warn('SW registration failed:', err);
+          });
+        });
+      }
+    </script>
   </body>
 </html>
-
