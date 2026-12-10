@@ -1,0 +1,24 @@
+{
+  "name": "Kinnor Studio by Selah Education",
+  "short_name": "Kinnor Studio",
+  "description": "Estudio interactivo de teoría musical, visualización armónica y escalas en tiempo real.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#050606",
+  "theme_color": "#050606",
+  "icons": [
+    {
+      "src": "/kinnor-logo-512.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/kinnor-logo-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
