@@ -3,7 +3,7 @@ const ASSETS_TO_CACHE = [
   '/',
   '/index.html',
   '/manifest.json',
-  '/kinnor-logo-512.png'
+  '/assets/aistudio/kinnor-logo-512_055e5bce.png'
 ];
 
 self.addEventListener('install', (event) => {
