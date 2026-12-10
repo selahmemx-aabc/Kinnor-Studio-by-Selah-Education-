@@ -1,0 +1,6 @@
+{
+  "name": "Kinnor Studio",
+  "description": "Aplicación educativa de teoría musical, análisis armónico en tiempo real, escalas modales, soporte Web MIDI y modo OBS Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
